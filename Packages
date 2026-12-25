@@ -1,0 +1,16 @@
+Package: com.razzberry.lockwalls
+Name: LockWalls
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: local.lockwalls
+Replaces: local.lockwalls
+Description: iOS 16-style lock screen gallery and clock editor (beta, tested on iPhone SE, iOS 15.8.8, Dopamine)
+Author: RazzBerry
+Maintainer: RazzBerry
+Section: Tweaks
+Filename: ./debs/com.razzberry.lockwalls_1.0.0_iphoneos-arm64.deb
+Size: 493528
+MD5sum: a62929d7be412ee2697d9fb8999c9c19
+SHA256: 95ad6a111e9d90f7acf23f082797938eb649dc099ed5e78d169bb1f7a4d6f97c
+

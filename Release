@@ -1,0 +1,10 @@
+Origin: RazzBerry
+Label: RazzBerry
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: RazzBerry's tweaks
+SHA256:
+ c0eba82432eb8d08daab82f74855e93b8949aa4e30a76bac6bfb7ac7958fd1ee 574 Packages
+ 3b0237eb72c04a48cd0b564756acaee419f05f02bbe6b3591d15e169fe0cb0ab 398 Packages.gz
